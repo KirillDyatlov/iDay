@@ -26,7 +26,7 @@ iDay представляет собой приложение, которое в
 
 # Где скачать?
 Скачать можете на нескольких площадках:
-<br>GitHub (здесь):
+<br>GitHub (здесь): https://github.com/KirillDyatlov/iDay/releases/tag/1.0.X
 <br>RuStore: https://www.rustore.ru/catalog/app/com.watermedia.iday
 <br>Яндекс Диск: https://disk.yandex.ru/d/TkoYmm57ZcaYHg
 <br>Google Drive: https://drive.google.com/file/d/1SDGfKrL8RhfX7sCvhQXlWo7POs9M4LN4/view?usp=sharing
